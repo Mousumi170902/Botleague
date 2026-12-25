@@ -1,3 +1,5 @@
+<img src=".github/banner.svg" alt="BotLeague Player Portal: Sign-up and profiles for a robotics competition league" width="100%"/>
+
 # BotLeague – Player Portal (Frontend)
 
 Front end for player sign-up and profiles on **BotLeague**, India's robotics competition league for schools and colleges ([botleague.in](https://botleague.in)).
